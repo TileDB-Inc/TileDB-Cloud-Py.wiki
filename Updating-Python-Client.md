@@ -13,6 +13,6 @@ $ git clone git@github.com:TileDB-Inc/TileDB-REST.git
 
 # Regenerate
 $ cd /path/to/TileDB-Distributed--Cloud-Py
-$ rm -rf tiledb/cloud/api && ./update_generated.sh rest /tmp/TileDB-REST/ tiledb/cloud/api
+$ rm -rf tiledb/cloud/rest_api && ./update_generated.sh rest /tmp/TileDB-REST/ tiledb/cloud
 ```
 
