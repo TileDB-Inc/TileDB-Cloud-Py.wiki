@@ -1,7 +1,6 @@
 Publishing to Pypi is automated through Azure Pipelines. The following are the steps needed to trigger a release:
 
-1. Update the setup.py version number
-2. Create a github release
+1. Create a github release
   a. Set the git tag to vX.Y.Z, important that the tag is preceded by `v`
   b. Include change log details
 
